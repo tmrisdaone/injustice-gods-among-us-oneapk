@@ -1,0 +1,17 @@
+# Injustice: Gods Among Us — agmod.org Mali MOD archive intake
+# Archive page: https://agmod.org/injustice-gods-among-us-v3-5-mod-apk-data-all-android/
+# Variant: v3.5.1 MOD (unlimited money, "fully offline"), Mali GPU data, Android 14 claim.
+#
+# DISK NOTE: the 2.4 GB archive is kept at ~/Downloads/injustice v3.5-Mali-Mod-apk Data.7z
+# instead of being copied into source/ (host has <8 GB free; duplicating it here would not
+# leave room for the build). build_single_apk.py verifies this hash on every build and
+# streams members directly from the archive. If the file is ever moved, update SEVENZ in
+# scripts/build_single_apk.py.
+#
+# Archive members (7z listing):
+#   injustice v3.5-Mali-Mod.agmod.org.apk                    44,461,003 bytes
+#   com.wb.goog.injustice/main.5021016.com.wb.goog.injustice.obb  1,343,313,121 bytes
+#   com.wb.goog.injustice/patch.5021016.com.wb.goog.injustice.obb 1,343,313,070 bytes
+
+5051e5161b51144345f371ce97f8793a3d399f18346e6d5662a261da03f80a26  injustice v3.5-Mali-Mod-apk Data.7z
+0a56cbfaf2e163eb855e6cb3cd3df4791a0f0506ab0b33d44eb1558a10018725  injustice v3.5-Mali-Mod.agmod.org.apk
