@@ -13,7 +13,7 @@
     - `com.wb.goog.injustice/main.5021016.com.wb.goog.injustice.obb` — 1,343,313,121 bytes
     - `com.wb.goog.injustice/patch.5021016.com.wb.goog.injustice.obb` — 1,343,313,070 bytes
 - This build (`release/`):
-  - `InjusticeGAU-v3.5.1-Mali-mod-oneapk.apk` — 2,732,051,456 bytes (2605.61 MiB),
+  - `InjusticeGAU-v3.5.1-Mali-mod-oneapk.apk` — 2,732,179,133 bytes (2605.61 MiB),
     SHA-256 `c49795526bce7c2ec7df7a2db33d6bd7c3330abbd9dd90ffaecb21a66268a40b`
   - `InjusticeGAU-v3.5.1-Mali-mod-oneapk.apk.sha256` (+ uber `.idsig`)
 - Reproducible build: `scripts/build_single_apk.py` + `scripts/patches/ObbInstaller.smali`

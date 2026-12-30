@@ -9,8 +9,10 @@ it crashes" launch bug fixed — it now launches with Wi-Fi/mobile data on.
 - Package `com.wb.goog.injustice`, version 3.5 (5013016) / data 3.5.1 (5021016),
   minSdk 23, targetSdk 31
 - Engine: Unreal Engine 3 (Virtuos), **ARM32 only** (`armeabi-v7a`)
-- Output: `release/InjusticeGAU-v3.5.1-Mali-mod-oneapk.apk` — ~2.65 GB
-- SHA-256: see `release/InjusticeGAU-v3.5.1-Mali-mod-oneapk.apk.sha256`
+- Output: `release/InjusticeGAU-v3.5.1-Mali-mod-oneapk.apk` — 2,732,179,133 bytes
+- SHA-256: `c49795526bce7c2ec7df7a2db33d6bd7c3330abbd9dd90ffaecb21a66268a40b`
+- Download: [GitHub release `v3.5.1-oneapk`](https://github.com/tmrisdaone/injustice-gods-among-us-oneapk/releases/tag/v3.5.1-oneapk)
+  (two parts — GitHub's 2 GiB asset limit — join with `cat`, see release notes)
 
 ## Requirements — read before installing
 
